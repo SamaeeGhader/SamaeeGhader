@@ -68,7 +68,7 @@ Open to senior backend and PHP/Laravel opportunities, remote work, custom softwa
 
 ---
 
-# فارسی | حاتم سمایی قادر
+# حاتم سمایی قادر
 
 ### برنامه‌نویس ارشد PHP و Laravel | توسعه‌دهنده بک‌اند
 
