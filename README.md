@@ -1,109 +1,90 @@
-# Hatam Samaee Ghader 👋
+<div align="center">
 
-### Senior PHP & Laravel Developer | Backend Engineer
+# Hatam Samaee Ghader
+### حاتم سمایی قادر
 
-**13+ Years of Professional Software Development Experience**
+**Senior Web Developer · PHP / Laravel · IT Management · AI-Assisted Development**
 
-I design, develop, maintain, and improve web applications, custom business platforms, and backend systems.
+Hamadan, Iran · [Email](mailto:Hatam.Samaee@gmail.com) · [GitHub](https://github.com/SamaeeGhader)
 
-My primary focus is PHP, Laravel, and MySQL. I also have practical experience with Vue.js, REST APIs, e-commerce platforms, and management systems.
+[فارسی](README.fa.md) · [English](README.md) · [Full Persian Resume](RESUME.fa.md) · [Full English Resume](RESUME.en.md)
 
-I use AI-assisted development tools to analyze existing code, troubleshoot issues, refactor code, and accelerate development while reviewing the quality, correctness, and security of the output.
+</div>
 
 ---
 
-## 🚀 Technical Skills
+## Professional Summary
 
-- **Backend:** PHP, Laravel
-- **Database:** MySQL
-- **Frontend:** Vue.js, JavaScript
-- **API:** REST API development and integration
+Senior web developer and IT professional with **13+ years of experience** in developing, maintaining, and supporting web-based software. Core experience includes **PHP, Laravel, MySQL, and WordPress**, alongside work on enterprise portals, SaaS modules, marketplaces, customer platforms, CMMS/ITSM systems, and organizational IT operations.
+
+Experienced in analyzing existing codebases, troubleshooting and improving software, coordinating technical work, supporting users, documenting systems, and delivering practical solutions for business and organizational needs.
+
+I also use AI-assisted development tools—including **ChatGPT Codex, Claude Code, and OpenCode**—to support codebase analysis, debugging, refactoring, and development workflows. AI-generated changes are reviewed against project logic, correctness, and security before adoption.
+
+## Core Areas
+
+- **Backend & Web:** PHP, Laravel, MySQL, WordPress
+- **Frontend:** HTML, CSS, jQuery, Ajax, Vue.js, Nuxt.js
 - **Version Control:** Git, GitHub
-- **AI-assisted development:** ChatGPT Codex, Claude Code, OpenCode
+- **IT Operations:** IT management, software/hardware support, infrastructure coordination
+- **Systems:** CMMS, ITSM, internal portals, customer platforms, multi-vendor e-commerce
+- **Infrastructure Exposure:** Windows Server, MikroTik, Cisco
+- **AI-Assisted Engineering:** ChatGPT Codex, Claude Code, OpenCode
 
-## 🤖 AI-Assisted Development
+## Selected Projects
 
-Practical use of AI coding assistants for:
-- Understanding and analyzing existing codebases
-- Debugging and troubleshooting
-- Refactoring and improving existing code
-- Assisting with test creation and technical documentation
-- Reviewing AI-generated code for correctness, security, and maintainability
+| Project | Description | Link |
+|---|---|---|
+| **Notrophil** | Modular education and counseling operations platform covering sales, advisor recruitment and exams, admission selection, contracts, referrals, SMS, and WordPress integrations. | [Live site](https://notruphil.com/) · [Technical case study](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
+| **Anjirtak** | Multi-vendor e-commerce platform built with Laravel and Vue.js. | [anjirtak.ir](https://anjirtak.ir/) |
+| **Ariadr** | Appointment booking and medical records platform. | [ariadr.ir](https://ariadr.ir/) |
+| **Moloop** | Customer club platform involving SMS services and USSD codes. | [moloop.ir](https://moloop.ir/) |
+| **CMMS – Mobin Petrochemical** | Web-based maintenance management system used by engineering teams. | Case study to be added |
+| **ITSM – Hamedan Water & Wastewater** | IT equipment management system; implementation and programming of the system. | Case study to be added |
+| **Online Taxi Management Panel** | Web-based panel developed for taxi agencies operating in different cities. | Case study to be added |
+| **Besat Internal Portal** | Organizational portal with news, food reservation, contractor registration, and internal information workflows. | Case study to be added |
+| **Olibanum** | Multi-purpose, multi-vendor online store. | Case study to be added |
+| **Persyar** | Online consulting project. | [persyar.ir](https://persyar.ir/) |
 
-AI is an assistant in my workflow, not a substitute for engineering judgment or code review.
+> Project descriptions and screenshots will be expanded gradually. Private source code and confidential client information will not be published.
 
-## 💼 Selected Projects
+## Professional Experience
 
-### Anjirtak — Multi-Vendor E-commerce Platform
-A multi-vendor online store developed with Laravel and Vue.js.
+| Period | Role / Organization | Focus |
+|---|---|---|
+| **Ordibehesht 1405 – Present** | Senior Programmer · Saramadan Rah Danesh (Notrophil) | SaaS modules; Laravel integration with the organization's WordPress platform; ongoing development. |
+| **Khordad 1403 – Khordad 1405** | FAVA / ICT Officer · Hamedan Water & Wastewater | Planning, implementation, supervision, and evaluation across software, hardware, networking, security, and communications infrastructure; ITSM system implementation. |
+| **Mehr 1399 – Khordad 1403** | University Instructor · Technical and Vocational University | Teaching specialized courses to electrical and computer groups. |
+| **Farvardin 1400 – Tir 1403** | IT Manager / Programmer · Hamedan Provincial Investment Company | IT responsibility, software project implementation, user training, and software/hardware troubleshooting. |
+| **Esfand 1398 – Esfand 1400** | PHP / Laravel Programmer & Analyst · Online Taxi Project | Development of an online taxi platform for agencies serving multiple cities in Iran. |
+| **Mehr 1397 – Farvardin 1399** | Web Developer · Tavan Did IT | PHP, Laravel, WordPress, SEO, website development, and project consulting. |
+| **Dey 1397 – Esfand 1398** | Senior Analyst / Programmer · Fanavaran Avijeh Arya | PHP/Laravel development, website projects, and SEO consulting. |
+| **Khordad 1396 – Mehr 1398** | PHP / Laravel Web Developer · Saina Gostar Kimia | Car marketplace website, employee attendance/payroll system, WordPress websites, and software project consulting. |
+| **Shahrivar 1396 – Ordibehesht 1397** | Web Designer / Developer · Arshida (Remote) | Development of an online taxi management panel sold to taxi agencies across Iran. |
+| **Azar 1396 – Khordad 1397** | Web Developer · Besat Institute, Kermanshah (Remote / Project-based) | Internal portal, news portal, food reservation, contractor registration, and information integration systems. |
+| **Ordibehesht 1392 – Farvardin 1393** | CMMS Programmer · Mobin Petrochemical / Sana Andisheh IT | Development and support of a web-based maintenance management system for engineering teams. |
+| **Farvardin 1393 – Present** | Independent / Project-based Software Development | Consulting, development, analysis, support, and delivery of software projects for different clients and organizations. |
 
-Website: https://anjirtak.ir/
+*Some remote, consulting, and project-based engagements overlap in time. They are presented as concurrent engagements where applicable, not as a strictly sequential employment history.*
 
-### Notruphil — Web Platform, Blog & Admin Panel
-I initiated this project approximately four years ago and implemented a significant part of its codebase. I later continued development with the assistance of ChatGPT Codex.
+## Education
 
-Website: https://notruphil.com/
+**B.Sc. in Computer Science**  
+Payame Noor University · 1385–1390
 
-### Ariadr — Medical Appointment & Records Platform
-A web-based platform for medical appointment scheduling and patient records.
+## Languages
 
-Website: https://ariadr.ir/
+- Persian: Native
+- English: Intermediate
 
-> Client production code is private. Public repositories will contain independent demonstrations and documentation only, without confidential source code or data.
+## Contact
 
-## 🧠 Engineering Interests
+For software development, backend engineering, Laravel projects, IT systems, and technical collaboration:
 
-- Backend architecture
-- Laravel ecosystem
-- SaaS and business applications
-- E-commerce platforms
-- Database design
-- REST API development
-- AI-assisted software engineering
-- Code quality and maintainability
-
-## 🤝 Professional Collaboration
-
-Open to senior backend and PHP/Laravel opportunities, remote work, custom software projects, and long-term technical collaboration.
+- **Email:** [Hatam.Samaee@gmail.com](mailto:Hatam.Samaee@gmail.com)
+- **GitHub:** [github.com/SamaeeGhader](https://github.com/SamaeeGhader)
+- **Location:** Hamadan, Iran
 
 ---
 
-# حاتم سمایی قادر
-
-### برنامه‌نویس ارشد PHP و Laravel | توسعه‌دهنده بک‌اند
-
-با بیش از ۱۳ سال تجربه حرفه‌ای در تحلیل، طراحی، توسعه و نگهداری سامانه‌های تحت وب و نرم‌افزارهای اختصاصی.
-
-تخصص اصلی من توسعه بک‌اند با PHP و Laravel، طراحی و کار با پایگاه داده MySQL و توسعه سامانه‌های تجاری، فروشگاهی و مدیریتی است. همچنین تجربه عملی کار با Vue.js و توسعه API دارم.
-
-### مهارت‌های فنی
-
-- برنامه‌نویسی PHP و Laravel
-- طراحی و کار با پایگاه داده MySQL
-- توسعه رابط کاربری با Vue.js
-- طراحی و توسعه REST API
-- توسعه سامانه‌های اختصاصی و فروشگاه‌های اینترنتی
-- Git و مدیریت نسخه‌های کد
-
-### توسعه نرم‌افزار با هوش مصنوعی
-
-در فرآیند توسعه نرم‌افزار به‌صورت عملی از ChatGPT Codex، Claude Code و OpenCode استفاده می‌کنم.
-
-کاربرد این ابزارها شامل تحلیل کدهای موجود، رفع خطا، بازآرایی و بهبود کد، کمک به تولید تست و مستندسازی است. خروجی هوش مصنوعی را از نظر صحت، امنیت و سازگاری با ساختار پروژه بررسی می‌کنم.
-
-### نمونه‌کارها
-
-**انجیرتک:** فروشگاه اینترنتی چندفروشندگی توسعه‌یافته با Laravel و Vue.js  
-https://anjirtak.ir/
-
-**نوتروفیل:** سامانه تحت وب شامل بلاگ و پنل مدیریت؛ آغاز توسعه پروژه و پیاده‌سازی بخش قابل‌توجهی از کد آن و ادامه توسعه با کمک ChatGPT Codex.  
-https://notruphil.com/
-
-**آریادکتر:** سامانه نوبت‌دهی و مدیریت پرونده‌های پزشکی  
-https://ariadr.ir/
-
-### زمینه همکاری
-
-آماده همکاری در موقعیت‌های برنامه‌نویسی بک‌اند، توسعه PHP و Laravel، پروژه‌های نرم‌افزاری اختصاصی، همکاری دورکاری و قراردادهای بلندمدت هستم.
-
-*سورس پروژه‌های مشتریان خصوصی و اطلاعات محرمانه آن‌ها در مخازن عمومی منتشر نمی‌شود.*
+<sub>This profile is a public professional summary. Detailed project case studies, screenshots, and additional technical documentation will be added after review. Confidential code and client data remain private.</sub>
