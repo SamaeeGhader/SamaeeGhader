@@ -5,7 +5,7 @@
 
 همدان، ایران · [ایمیل](mailto:Hatam.Samaee@gmail.com) · [GitHub](https://github.com/SamaeeGhader)
 
-[نسخه فارسی](README.fa.md) · [English](README.md) · [رزومه کامل فارسی](RESUME.fa.md) · [Full English Resume](RESUME.en.md)
+[![Persian profile](https://img.shields.io/badge/PERSIAN-PROFILE-2563eb?style=for-the-badge)](README.fa.md) [![English profile](https://img.shields.io/badge/ENGLISH-PROFILE-1d4ed8?style=for-the-badge)](README.md) [![Persian resume](https://img.shields.io/badge/PERSIAN-RESUME-059669?style=for-the-badge)](RESUME.fa.md) [![English resume](https://img.shields.io/badge/ENGLISH-RESUME-047857?style=for-the-badge)](RESUME.en.md)
 
 ---
 
@@ -31,16 +31,16 @@
 
 | پروژه | توضیح | لینک |
 |---|---|---|
-| **نوتروفیل** | پلتفرم عملیاتی آموزشی و مشاوره‌ای مبتنی بر Laravel با ماژول‌های فروش، جذب و آزمون مشاور، انتخاب رشته، قراردادها، ارجاع، پیامک و اتصال به WordPress. | [وب‌سایت](https://notruphil.com/) · [مطالعه موردی فنی](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
-| **انجیرتک** | فروشگاه اینترنتی چندفروشندگی با Laravel و Vue.js | [anjirtak.ir](https://anjirtak.ir/) |
-| **آریادکتر** | سامانه نوبت‌دهی و پرونده‌های پزشکی | [ariadr.ir](https://ariadr.ir/) |
-| **مولـوپ** | سامانه باشگاه مشتریان با خدمات پیامکی و کدهای USSD | [moloop.ir](https://moloop.ir/) |
+| **نوتروفیل** | پلتفرم عملیاتی آموزشی و مشاوره‌ای با ماژول‌های فروش، جذب مشاور، آزمون و اتصال به WordPress. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://notruphil.com/) [![Technical case study](https://img.shields.io/badge/TECHNICAL-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
+| **فروشگاه چندفروشندگی** | سامانه فروشگاهی چندفروشندگی مبتنی بر Laravel و Vue.js؛ معرفی عمومی بدون نام تجاری و بدون انتشار سورس. | [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study) |
+| **آریادکتر** | سامانه نوبت‌دهی و پرونده‌های پزشکی | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://ariadr.ir/) |
+| **مولـوپ** | سامانه باشگاه مشتریان با خدمات پیامکی و کدهای USSD | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://moloop.ir/) |
 | **CMMS پتروشیمی مبین** | سامانه تحت وب مدیریت تعمیرات و نگهداری مورد استفاده تیم‌های مهندسی | مستندات تکمیلی در آینده |
 | **ITSM آبفای همدان** | پیاده‌سازی و برنامه‌نویسی سامانه مدیریت تجهیزات فناوری اطلاعات | مستندات تکمیلی در آینده |
 | **پنل تاکسی آنلاین** | سامانه مدیریت و ارائه خدمات به آژانس‌های تاکسی در شهرهای مختلف | مستندات تکمیلی در آینده |
 | **پورتال مؤسسه بعثت** | پورتال داخلی، اخبار، رزرو غذا، ثبت‌نام پیمانکاران و یکپارچه‌سازی اطلاعات | مستندات تکمیلی در آینده |
 | **Olibanum** | فروشگاه اینترنتی چندمنظوره و چندفروشندگی | مستندات تکمیلی در آینده |
-| **پرسیار** | پروژه مشاوره آنلاین | [persyar.ir](https://persyar.ir/) |
+| **پرسیار** | پروژه مشاوره آنلاین | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://persyar.ir/) |
 
 > توضیحات فنی و تصاویر پروژه‌ها به‌تدریج اضافه می‌شوند. کدهای خصوصی و اطلاعات محرمانه کارفرمایان منتشر نخواهند شد.
 

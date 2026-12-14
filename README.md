@@ -7,7 +7,7 @@
 
 Hamadan, Iran · [Email](mailto:Hatam.Samaee@gmail.com) · [GitHub](https://github.com/SamaeeGhader)
 
-[فارسی](README.fa.md) · [English](README.md) · [Full Persian Resume](RESUME.fa.md) · [Full English Resume](RESUME.en.md)
+[![Persian profile](https://img.shields.io/badge/PERSIAN-PROFILE-2563eb?style=for-the-badge)](README.fa.md) [![English profile](https://img.shields.io/badge/ENGLISH-PROFILE-1d4ed8?style=for-the-badge)](README.md) [![Persian resume](https://img.shields.io/badge/PERSIAN-RESUME-059669?style=for-the-badge)](RESUME.fa.md) [![English resume](https://img.shields.io/badge/ENGLISH-RESUME-047857?style=for-the-badge)](RESUME.en.md)
 
 </div>
 
@@ -35,16 +35,16 @@ I also use AI-assisted development tools—including **ChatGPT Codex, Claude Cod
 
 | Project | Description | Link |
 |---|---|---|
-| **Notrophil** | Modular education and counseling operations platform covering sales, advisor recruitment and exams, admission selection, contracts, referrals, SMS, and WordPress integrations. | [Live site](https://notruphil.com/) · [Technical case study](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
-| **Anjirtak** | Multi-vendor e-commerce platform built with Laravel and Vue.js. | [anjirtak.ir](https://anjirtak.ir/) |
-| **Ariadr** | Appointment booking and medical records platform. | [ariadr.ir](https://ariadr.ir/) |
-| **Moloop** | Customer club platform involving SMS services and USSD codes. | [moloop.ir](https://moloop.ir/) |
+| **Notrophil** | Modular education and counseling operations platform. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://notruphil.com/) [![Technical case study](https://img.shields.io/badge/TECHNICAL-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
+| **Multi-Vendor E-commerce** | An anonymized multi-vendor platform built with Laravel and Vue.js. | [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study) |
+| **Ariadr** | Appointment booking and medical records platform. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://ariadr.ir/) |
+| **Moloop** | Customer club platform involving SMS services and USSD codes. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://moloop.ir/) |
 | **CMMS – Mobin Petrochemical** | Web-based maintenance management system used by engineering teams. | Case study to be added |
 | **ITSM – Hamedan Water & Wastewater** | IT equipment management system; implementation and programming of the system. | Case study to be added |
 | **Online Taxi Management Panel** | Web-based panel developed for taxi agencies operating in different cities. | Case study to be added |
 | **Besat Internal Portal** | Organizational portal with news, food reservation, contractor registration, and internal information workflows. | Case study to be added |
 | **Olibanum** | Multi-purpose, multi-vendor online store. | Case study to be added |
-| **Persyar** | Online consulting project. | [persyar.ir](https://persyar.ir/) |
+| **Persyar** | Online consulting project. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://persyar.ir/) |
 
 > Project descriptions and screenshots will be expanded gradually. Private source code and confidential client information will not be published.
 

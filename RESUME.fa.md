@@ -104,7 +104,7 @@
 ## پروژه‌های منتخب
 
 - **Notrophil:** پلتفرم SaaS شامل بلاگ و پنل مدیریتی — https://notruphil.com/
-- **Anjirtak:** فروشگاه چندفروشندگی مبتنی بر Laravel و Vue.js — https://anjirtak.ir/
+- **فروشگاه چندفروشندگی:** سامانه چندفروشندگی مبتنی بر Laravel و Vue.js. [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study)
 - **Ariadr:** سامانه نوبت‌دهی و پرونده‌های پزشکی — https://ariadr.ir/
 - **Moloop:** باشگاه مشتریان، خدمات پیامکی و USSD — https://moloop.ir/
 - **CMMS پتروشیمی مبین:** سامانه مدیریت تعمیرات و نگهداری.

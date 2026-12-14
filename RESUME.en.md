@@ -104,7 +104,7 @@ I use AI-assisted development tools including ChatGPT Codex, Claude Code, and Op
 ## Selected Projects
 
 - **Notrophil:** SaaS platform with a blog and management panel — https://notruphil.com/
-- **Anjirtak:** Multi-vendor e-commerce platform built with Laravel and Vue.js — https://anjirtak.ir/
+- **Multi-Vendor E-commerce:** Multi-vendor platform built with Laravel and Vue.js. [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study)
 - **Ariadr:** Appointment booking and medical records platform — https://ariadr.ir/
 - **Moloop:** Customer club with SMS services and USSD codes — https://moloop.ir/
 - **Mobin Petrochemical CMMS:** Maintenance management system.
