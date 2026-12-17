@@ -130,5 +130,5 @@ Payame Noor University | 1385–1390
 - GitHub: https://github.com/SamaeeGhader
 - Hamadan, Iran
 
-### Dorsamedix
+- **Dorsamedix public case study:** https://github.com/SamaeeGhader/dorsamedix-platform-case-study — application source code remains private.
 - Healthcare practice management platform focused on patient records, appointment scheduling, doctor discovery, and clinic workflows. Source code is maintained in a private repository.
