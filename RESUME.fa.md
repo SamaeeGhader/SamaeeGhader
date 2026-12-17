@@ -103,16 +103,16 @@
 
 ## پروژه‌های منتخب
 
-- **Notrophil:** پلتفرم SaaS شامل بلاگ و پنل مدیریتی — https://notruphil.com/
-- **فروشگاه چندفروشندگی:** سامانه چندفروشندگی مبتنی بر Laravel و Vue.js. [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study)
-- **Ariadr:** سامانه نوبت‌دهی و پرونده‌های پزشکی — https://ariadr.ir/
-- **Moloop:** باشگاه مشتریان، خدمات پیامکی و USSD — https://moloop.ir/
-- **CMMS پتروشیمی مبین:** سامانه مدیریت تعمیرات و نگهداری.
+- **نوتروفیل:** پلتفرم عملیاتی آموزشی و مشاوره‌ای — [وب‌سایت](https://notruphil.com/) · [مطالعه موردی فنی](https://github.com/SamaeeGhader/notrophil-platform-case-study)
+- **Dorsamedix:** پلتفرم مدیریت خدمات پزشکی برای پرونده بیماران، نوبت‌دهی، معرفی پزشکان و فرایندهای مطب؛ نام Dorsa با الهام از «دُر» به معنای مروارید و گوهر — [وب‌سایت زنده](https://ariadr.ir/) · [مطالعه موردی عمومی](https://github.com/SamaeeGhader/dorsamedix-platform-case-study) · کد منبع خصوصی است.
+- **فروشگاه چندفروشندگی:** سامانه چندفروشندگی مبتنی بر Laravel و Vue.js — [مطالعه موردی عمومی](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study)
+- **مولـوپ:** باشگاه مشتریان با خدمات پیامکی و کدهای USSD — https://moloop.ir/
+- **CMMS پتروشیمی مبین:** سامانه تحت وب مدیریت تعمیرات و نگهداری.
 - **ITSM آبفای همدان:** سامانه مدیریت تجهیزات فناوری اطلاعات.
 - **پنل تاکسی آنلاین:** سامانه مدیریت آژانس‌ها.
 - **پورتال مؤسسه بعثت:** پورتال سازمانی و گردش اطلاعات.
 - **Olibanum:** فروشگاه چندمنظوره و چندفروشندگی.
-- **Persyar:** پروژه مشاوره آنلاین — https://persyar.ir/
+- **پرسیار:** پروژه مشاوره آنلاین — https://persyar.ir/
 
 ## تحصیلات
 
