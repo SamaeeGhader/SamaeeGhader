@@ -1,6 +1,9 @@
 <div align="center">
 
 # Hatam Samaee Ghader
+
+> **Dorsamedix: Health is the most precious pearl of life; caring for this gem is our most valuable commitment.**
+
 ### حاتم سمایی قادر
 
 **Senior Web Developer · PHP / Laravel · IT Management · AI-Assisted Development**
