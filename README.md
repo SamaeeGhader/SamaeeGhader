@@ -36,6 +36,7 @@ I also use AI-assisted development tools—including **ChatGPT Codex, Claude Cod
 | Project | Description | Link |
 |---|---|---|
 | **Notrophil** | Modular education and counseling operations platform. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://notruphil.com/) [![Technical case study](https://img.shields.io/badge/TECHNICAL-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
+| **Dorsamedix** | Healthcare practice management platform focused on patient records, appointment scheduling, doctor discovery, and clinic workflows. | Private project · Case study in preparation |
 | **Multi-Vendor E-commerce** | An anonymized multi-vendor platform built with Laravel and Vue.js. | [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study) |
 | **Ariadr** | Appointment booking and medical records platform. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://ariadr.ir/) |
 | **Moloop** | Customer club platform involving SMS services and USSD codes. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://moloop.ir/) |
