@@ -32,9 +32,8 @@
 | پروژه | توضیح | لینک |
 |---|---|---|
 | **نوتروفیل** | پلتفرم عملیاتی آموزشی و مشاوره‌ای با ماژول‌های فروش، جذب مشاور، آزمون و اتصال به WordPress. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://notruphil.com/) [![Technical case study](https://img.shields.io/badge/TECHNICAL-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
-| **Dorsamedix** | پلتفرم مدیریت خدمات پزشکی با تمرکز بر پرونده بیماران، نوبت‌دهی، معرفی پزشکان و مدیریت مطب. | [مطالعه موردی عمومی](https://github.com/SamaeeGhader/dorsamedix-platform-case-study) · سورس خصوصی |
+| **Dorsamedix** | پلتفرم مدیریت خدمات پزشکی برای پرونده بیماران، نوبت‌دهی، معرفی پزشکان و فرایندهای مطب. **دُرسا؛ سلامتی، دُرّ گران‌بهای زندگی است؛ مراقبت از این گوهر، ارزشمندترین تعهد ماست.** نام Dorsa با الهام از واژه «دُر» به معنی مروارید و گوهر انتخاب شده است. | [![وب‌سایت زنده](https://img.shields.io/badge/LIVE-WEBSITE-16a34a?style=for-the-badge)](https://ariadr.ir/) [![مطالعه موردی عمومی](https://img.shields.io/badge/PUBLIC-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/dorsamedix-platform-case-study) · سورس خصوصی |
 | **فروشگاه چندفروشندگی** | سامانه فروشگاهی چندفروشندگی مبتنی بر Laravel و Vue.js؛ معرفی عمومی بدون نام تجاری و بدون انتشار سورس. | [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study) |
-| **آریادکتر** | سامانه نوبت‌دهی و پرونده‌های پزشکی | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://ariadr.ir/) |
 | **مولـوپ** | سامانه باشگاه مشتریان با خدمات پیامکی و کدهای USSD | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://moloop.ir/) |
 | **CMMS پتروشیمی مبین** | سامانه تحت وب مدیریت تعمیرات و نگهداری مورد استفاده تیم‌های مهندسی | مستندات تکمیلی در آینده |
 | **ITSM آبفای همدان** | پیاده‌سازی و برنامه‌نویسی سامانه مدیریت تجهیزات فناوری اطلاعات | مستندات تکمیلی در آینده |
