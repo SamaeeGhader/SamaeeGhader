@@ -6,7 +6,7 @@
 
 ### حاتم سمایی قادر
 
-**Senior Web Developer · PHP / Laravel · IT Management · AI-Assisted Development**
+Senior PHP & Laravel Developer | Backend & Full-Stack Systems | Nuxt.js | AI-Assisted Engineering
 
 Hamadan, Iran · [Email](mailto:Hatam.Samaee@gmail.com) · [GitHub](https://github.com/SamaeeGhader)
 
