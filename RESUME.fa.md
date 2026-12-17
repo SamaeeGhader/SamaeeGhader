@@ -130,5 +130,5 @@
 - GitHub: https://github.com/SamaeeGhader
 - همدان، ایران
 
-### Dorsamedix
+- **مطالعه موردی عمومی Dorsamedix:** https://github.com/SamaeeGhader/dorsamedix-platform-case-study — کد منبع پروژه خصوصی است.
 - پلتفرم مدیریت خدمات پزشکی با تمرکز بر پرونده بیماران، نوبت‌دهی، معرفی پزشکان و فرآیندهای مطب؛ کد منبع در مخزن خصوصی نگهداری می‌شود.
