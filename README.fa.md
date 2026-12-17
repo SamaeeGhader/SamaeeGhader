@@ -32,7 +32,7 @@
 | پروژه | توضیح | لینک |
 |---|---|---|
 | **نوتروفیل** | پلتفرم عملیاتی آموزشی و مشاوره‌ای با ماژول‌های فروش، جذب مشاور، آزمون و اتصال به WordPress. | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://notruphil.com/) [![Technical case study](https://img.shields.io/badge/TECHNICAL-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/notrophil-platform-case-study) |
-| **Dorsamedix** | پلتفرم مدیریت خدمات پزشکی با تمرکز بر پرونده بیماران، نوبت‌دهی، معرفی پزشکان و فرآیندهای مطب. | پروژه خصوصی؛ مطالعه موردی در حال آماده‌سازی |
+| **Dorsamedix** | پلتفرم مدیریت خدمات پزشکی با تمرکز بر پرونده بیماران، نوبت‌دهی، معرفی پزشکان و مدیریت مطب. | [مطالعه موردی عمومی](https://github.com/SamaeeGhader/dorsamedix-platform-case-study) · سورس خصوصی |
 | **فروشگاه چندفروشندگی** | سامانه فروشگاهی چندفروشندگی مبتنی بر Laravel و Vue.js؛ معرفی عمومی بدون نام تجاری و بدون انتشار سورس. | [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study) |
 | **آریادکتر** | سامانه نوبت‌دهی و پرونده‌های پزشکی | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://ariadr.ir/) |
 | **مولـوپ** | سامانه باشگاه مشتریان با خدمات پیامکی و کدهای USSD | [![Live site](https://img.shields.io/badge/LIVE-SITE-16a34a?style=for-the-badge)](https://moloop.ir/) |
