@@ -1,5 +1,7 @@
 # Professional Resume | Hatam Samaee Ghader
 
+**Senior PHP & Laravel Developer | Backend & Full-Stack Systems | Nuxt.js | AI-Assisted Engineering**
+
 **Senior Web Developer & IT Professional**  
 Focus: PHP, Laravel, MySQL, WordPress, enterprise web systems, and IT operations
 
