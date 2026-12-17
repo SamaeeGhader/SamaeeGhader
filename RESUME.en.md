@@ -103,11 +103,11 @@ I use AI-assisted development tools including ChatGPT Codex, Claude Code, and Op
 
 ## Selected Projects
 
-- **Notrophil:** SaaS platform with a blog and management panel — https://notruphil.com/
-- **Multi-Vendor E-commerce:** Multi-vendor platform built with Laravel and Vue.js. [![View case study](https://img.shields.io/badge/VIEW-CASE_STUDY-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study)
-- **Ariadr:** Appointment booking and medical records platform — https://ariadr.ir/
+- **Notrophil:** Modular education and counseling operations platform — [Live website](https://notruphil.com/) · [Technical case study](https://github.com/SamaeeGhader/notrophil-platform-case-study)
+- **Dorsamedix:** Healthcare practice management platform for patient records, appointment scheduling, doctor discovery, and clinic workflows. Brand idea: Dorsa, inspired by Persian Dorr (دُر), meaning pearl or precious gem — [Live website](https://ariadr.ir/) · [Public case study](https://github.com/SamaeeGhader/dorsamedix-platform-case-study) · Application source code is private.
+- **Multi-Vendor E-commerce:** An anonymized multi-vendor platform built with Laravel and Vue.js — [Public case study](https://github.com/SamaeeGhader/multi-vendor-ecommerce-case-study)
 - **Moloop:** Customer club with SMS services and USSD codes — https://moloop.ir/
-- **Mobin Petrochemical CMMS:** Maintenance management system.
+- **Mobin Petrochemical CMMS:** Web-based maintenance management system.
 - **Hamedan Water & Wastewater ITSM:** IT equipment management system.
 - **Online Taxi Panel:** Taxi agency management system.
 - **Besat Internal Portal:** Organizational portal and information workflows.
